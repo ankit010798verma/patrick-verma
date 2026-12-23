@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Hanken+Grotesk:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -285,7 +285,7 @@
     mark(atEnd ? links.length - 1 : Math.max(0, past - 1));
   };
   links.forEach((a, i) => a.addEventListener('click', () => { held = true; mark(i); open(false); }));
-  // Phones and tablets: one button slides in a tile with every section
+  // Phones and tablets: one button slides in a panel with every section
   const open = yes => { nav.classList.toggle('open', yes); button.setAttribute('aria-expanded', yes); button.lastChild.textContent = yes ? 'Close' : 'Menu'; };
   nav.classList.add('fold');
   button.addEventListener('click', () => open(!nav.classList.contains('open')));
